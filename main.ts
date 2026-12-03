@@ -596,10 +596,10 @@ function dfs(puz, grid, sc, budget, state, variant) {
  * left unused. The numbers are set so the worst case fits well inside
  * the 60-second wall on one CPU, with margin for a slower sandbox.
  */
-const TOTAL_WORK = 1200000;
-const PER_PUZZLE_WORK = 250000;
+const TOTAL_WORK = 700000;
+const PER_PUZZLE_WORK = 180000;
 /** Work a single search attempt may spend before a restart. */
-const ATTEMPT_WORK = 120000;
+const ATTEMPT_WORK = 90000;
 /** Probing passes at the root of a puzzle (it stops early when a pass
  * moves nothing, so a high limit only costs work while it progresses). */
 const PROBE_PASSES = 30;
